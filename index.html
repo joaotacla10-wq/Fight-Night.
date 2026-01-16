@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>CodePen - A Pen by joao victor</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fight Night</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>FIGHT NIGHT</h1>
+    <p>Click odds to build a parlay</p>
+  </header>
+
+  <div class="container" id="fightsContainer">
+    <!-- Fight cards will be dynamically inserted here -->
+  </div>
+
+  <div class="slip">
+    <h3>Parlay Slip</h3>
+    <ul id="bets"></ul>
+
+    <label>
+      Stake ($)
+      <input type="number" id="stake" value="10" />
+    </label>
+
+    <p>Total Odds: <strong id="totalOdds">—</strong></p>
+    <p>Potential Payout: <strong id="payout">—</strong></p>
+
+    <button id="clear">Clear Slip</button>
+  </div>
+
+  <!-- ADMIN PANEL -->
+  <div class="admin" id="adminPanel" style="display: none;">
+    <h3>Admin Panel – Edit Odds</h3>
+    <div id="adminInputs"></div>
+    <button id="updateOdds">Update Odds</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
